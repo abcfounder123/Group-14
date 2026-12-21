@@ -295,6 +295,130 @@ Membership operators (2)
 
 ------------------------------------------------------
 
+Logical operators (3)
+
+1. not 
+2. and
+3. or
+
+------------------------------------------------------
+
+Bitwise operator Vs logical operator
+
+0011 & 0001    =>   0001
+True and True  =>   True
+
+0011 | 0001    =>   0011
+True or False  =>   True
+
+~ 01           =>   10
+not True       =>   False
+
+------------------------------------------------------
+
+Ternary operator, conditional operator, if-else operator
+
+"pass" if mark >= 40 else "fail"
+"fail" if mark < 40 else "pass"
+
+------------------------------------------------------
+
+mark = 80
+condition_for_pass = mark >= 40
+condition_for_fail = mark < 40
+
+result = "pass" if condition_for_pass else "fail"
+result2 = "fail" if condition_for_fail else "pass"
+
+print(result)
+print(result2)
+
+------------------------------------------------------
+
+Assignment (13)
+
+1. normal assign                  =
+
+2. exponent and assign            **=
+3. multiply and assign            *=
+4. division and assign            /=
+5. floor division and assign      //=
+6. modulus and assign             %=
+7. add and assign                 +=
+8. substract and assign           -=
+
+9. left shift and assign          <<=
+10. right shift and assign        <<=
+11. bitwise AND and assign        &=
+12. exclusive OR and assign       ^=
+13. bitwise OR and assign         |=
+
+------------------------------------------------------
+
+walrus operator (:=)
+- operation and assign 
+- assign in operation
+
+------------------------------------------------------
+
+Groups of operators (8) 
+1. Arithmetic operator(9) 
+2. Bitwise operators(6)
+3. Comparison operators (6) 
+4. Identity operators (2)
+5. Membership operators (2)
+6. Logical operator (3)
+7. Conditional operator (1)
+8. Assignment (14)
+
+------------------------------------------------------
+
+Exercises
+1. Precedence (15)
+2. Operators (43)
+3. Groups of operators (8) 
+4. Groups of operators by operand (3) (4, 38, 1)
+5. Associativity (e u assign) (19, 24)
+
+------------------------------------------------------------------------------------------------------------
+
+Precedence 15 ခုက ဒါကို အလွတ်ကျက်ရပါမယ်။
+
+(e u */ +-) 
+(shift and or 2) 
+(c not and or) 
+(t assignment walrus)
+
+#################################################
+
+Associativity ကတော့ (e u assign) ကို အလွတ်ကျက်ရပါမယ်။
+
+#################################################
+
+အနှစ်ချုပ်
+
+e u မြှောက်စား ပေါင်းနှုတ်
+shift and or နှစ်ခု
+c not and or
+t assignment walrus 
+
+
+e u assign
+
+#################################################
+
+ဒီအတိုကောက်နှစ်ခုတည်းနဲ့ 
+
+1. Precedence (15)
+2. Operators (43)
+3. Groups of operators (8 ) 
+4. Groups of operators by operand (3) (4, 38, 1)
+5. Associativity (e u assign) (19, 24)
+
+ဒီငါးခုလုံးကို ပြန်ပြီး ပုံဖော်နိုင်ရပါမယ်။
+
+##################################################################################################
+
 """
 
 
